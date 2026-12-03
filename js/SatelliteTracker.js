@@ -48,7 +48,7 @@ window.SatelliteTracker = class {
         }
 
         // Create
-        this.registry = new SatelliteRegistry(this, "php/catalog.php");
+        this.registry = new SatelliteRegistry(this, "data/catalog.txt");
         this.renderer = new Renderer(this, canvasWrapperId);
         this.spaceScene = new SpaceScene(this, this.renderer);
         this.hudScene = new HUDScene(this);
